@@ -13,7 +13,8 @@ flutter 版本更新
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_app_update/Sources/flutter_app_update/**/*.{h,m}'
+  s.public_header_files = 'flutter_app_update/Sources/flutter_app_update/include/**/*.h'
   s.dependency 'Flutter'
   s.platform = :ios, '8.0'
 
