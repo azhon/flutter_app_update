@@ -1,3 +1,6 @@
+## 3.2.5
+merge PR #26
+
 ## 3.2.4
 add SPM support for iOS
 
